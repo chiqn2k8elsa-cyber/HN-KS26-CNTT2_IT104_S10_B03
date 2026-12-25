@@ -22,10 +22,10 @@
       </nav>
       <div class="shop-tools">
         <form class="search-form" action="/tim-kiem" method="get">
+          <!-- Dùng GET vì tìm kiếm chỉ có nhiệm vụ lấy dữ liệu, không làm thay đổi dữ liệu trên máy chủ. Ngoài ra, từ khóa sẽ hiển thị trên URL nên người dùng có thể lưu lại trang kết quả hoặc chia sẻ cho người khác. --> 
           <label for="tu-khoa">Tìm</label>
           <input type="text" id="tu-khoa" name="tu_khoa" placeholder="Ô gấp, áo mưa" required>
           <button type="submit">Tìm</button>
-          <!-- GET được dùng vì tìm kiếm chỉ cần gửi từ khóa qua URL, không làm thay đổi dữ liệu trên máy chủ. -->
         </form>
         <a class="cart-link" href="https://example.com/gio-hang">Giỏ hàng (2)</a>
       </div>
